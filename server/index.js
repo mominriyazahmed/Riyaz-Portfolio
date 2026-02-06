@@ -3,7 +3,9 @@ const cors = require('cors');
 const dotenv = require('dotenv');
 
 dotenv.config();
-
+app.use(cors({
+  origin: "https://portfolio-riyaz-theta.vercel.app/"
+}));
 const app = express();
 const PORT = process.env.PORT || 5000;
 
